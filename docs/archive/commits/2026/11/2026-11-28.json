@@ -1,0 +1,14 @@
+[
+  {"date":"2026-11-28","category":"Moonbase","repository":"core","module":"lunar","version":"59 (#4397)","commit":"2474cfcd066dfb8f8435b3d30929e53350f57639","title":"lunar updated to 59 (#4397)","summary":"version bumped to 59 (#4397)"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"core","module":"lunar","version":"60 (#4398)","commit":"b3e6ae7b2fe382a70c5d88977592a9a583b2bc49","title":"lunar updated to 60 (#4398)","summary":"version bumped to 60 (#4398)"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"mupdf","version":"1.28.7","commit":"17f9c22e7e618d3ea5807ac250f0b62f369c8f9b","title":"mupdf updated to 1.28.7","summary":"version bumped to 1.28.7"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"tesseract","version":"5.5.5","commit":"4db0bcdfa42b72bd72f282770d8b622ebe63d4da","title":"tesseract updated to 5.5.5","summary":"version bumped to 5.5.5"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"xl2tpd","version":"1.3.21","commit":"560e104ab8c87b9f8f9b92eb7f8b7f65757146aa","title":"xl2tpd updated to 1.3.21","summary":"version bumped to 1.3.21"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"partclone","version":"0.3.55","commit":"605c4361004082d00a703c42e8b9842c9b359836","title":"partclone updated to 0.3.55","summary":"version bumped to 0.3.55"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"thunderbird","version":"161.0.","commit":"6cc07bb1f33c9cbd63ddcaa58d9316a5ccb9bfd4","title":"thunderbird updated to 161.0.","summary":"bump to 161.0."},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"spaceship-prompt","version":"4.22.7","commit":"74a141fd35b2d20873998732bf72e57d635abf76","title":"spaceship-prompt updated to 4.22.7","summary":"version bumped to 4.22.7"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"upx","version":"5.3.1","commit":"a4ecbaf863a55d08521ad40737b73d490dc673b1","title":"upx updated to 5.3.1","summary":"version bumped to 5.3.1"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"mxml","version":"4.0.7","commit":"dbb26ba12d6f62bf8b75d25cd78e57ee4ba199b1","title":"mxml updated to 4.0.7","summary":"version bumped to 4.0.7"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"ccid","version":"1.8.4","commit":"dd6be75e98ef4ddc457a515abec68316275f44b3","title":"ccid updated to 1.8.4","summary":"version bumped to 1.8.4"},
+  {"date":"2026-11-28","category":"Moonbase","repository":"other","module":"dust","version":"1.2.8","commit":"e79129fe9c9ab238f0a93311bc6afe9e5774c9f0","title":"dust updated to 1.2.8","summary":"version bumped to 1.2.8"}
+]
