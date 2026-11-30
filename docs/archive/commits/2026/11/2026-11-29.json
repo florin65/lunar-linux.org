@@ -1,0 +1,6 @@
+[
+  {"date":"2026-11-29","category":"Moonbase","repository":"core","module":"lunar","version":"61 (#4399)","commit":"bee9c8969bc557fe8eb1bbbaa4334816b6dfca74","title":"lunar updated to 61 (#4399)","summary":"version bumped to 61 (#4399)"},
+  {"date":"2026-11-29","category":"Moonbase","repository":"other","module":"wine","version":"11.23","commit":"36f7129b620bb630dd17e1d0cba22d23835a48f5","title":"wine updated to 11.23","summary":"version bumped to 11.23"},
+  {"date":"2026-11-29","category":"Moonbase","repository":"other","module":"runc","version":"1.6.0","commit":"68a18228fdc8372715aa84edb1d6369505309f43","title":"runc updated to 1.6.0","summary":"version bumped to 1.6.0"},
+  {"date":"2026-11-29","category":"Moonbase","repository":"other","module":"libmikmod","version":"3.3.17","commit":"d36b0423a2dc04b41d0fe017f78e720e5bd3cb5d","title":"libmikmod updated to 3.3.17","summary":"version bumped to 3.3.17"}
+]
