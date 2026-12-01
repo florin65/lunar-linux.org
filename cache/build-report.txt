@@ -1,5 +1,5 @@
 Website build report
-Date: 2026-11-30 09:14:51
+Date: 2026-12-01 12:29:36
 Status: completed
 
 Problems
@@ -18,8 +18,8 @@ Archive
   warnings: 0
 
 Pages
-  generated: 4
-  unchanged: 40
+  generated: 3
+  unchanged: 41
   failed: 0
 
 Maintenance
