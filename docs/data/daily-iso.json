@@ -1,7 +1,7 @@
 {
-  "iso_file": "lunar-1.8.0-daily-20261202-x86_64.iso",
-  "iso_url": "https://lunar.lart.ca/dl/lunar-1.8.0-daily-20261202-x86_64.iso",
-  "sha256": "38bd723ff935215a6aaaa66aedf2fd3fa76ee1e78f1ce5cea59a9fb195b1c140",
-  "iso_date": "2026-12-02",
-  "generated_at": "2026-12-02T09:46:37Z"
+  "iso_file": "lunar-1.8.0-daily-20261203-x86_64.iso",
+  "iso_url": "https://lunar.lart.ca/dl/lunar-1.8.0-daily-20261203-x86_64.iso",
+  "sha256": "ea3d351c71c40f679dfadd6c6bcfc9fbae455b78486999fae9f11d1cb277e89b",
+  "iso_date": "2026-12-03",
+  "generated_at": "2026-12-03T03:48:58Z"
 }

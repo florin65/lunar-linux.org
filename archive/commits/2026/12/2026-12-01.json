@@ -39,5 +39,8 @@
   {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"libindi","version":"2.2.6","commit":"e6af01574a5c6c0c7e54add9099d1c7e2f591d6d","title":"libindi updated to 2.2.6","summary":"version bumped to 2.2.6"},
   {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"libdmtx","version":"0.7.8 (#7827)","commit":"e7f2e0e32aa86de71c01ae01727097b254fa593f","title":"libdmtx updated to 0.7.8 (#7827)","summary":"bump to 0.7.8 (#7827)"},
   {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"imath","version":"3.2.3 (#7731)","commit":"f8f3d3ff45c265fad8f038a2737fd28bc5f6fdb9","title":"imath updated to 3.2.3 (#7731)","summary":"bump to 3.2.3 (#7731)"},
-  {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"vid.stab","version":"1.1.2 (#7764)","commit":"ff1a0a844e9bdd5a87f3269ae191c1655823fb24","title":"vid.stab updated to 1.1.2 (#7764)","summary":"bump to 1.1.2 (#7764)"}
+  {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"vid.stab","version":"1.1.2 (#7764)","commit":"ff1a0a844e9bdd5a87f3269ae191c1655823fb24","title":"vid.stab updated to 1.1.2 (#7764)","summary":"bump to 1.1.2 (#7764)"},
+  {"date":"2026-12-01","category":"Moonbase","repository":"kde","module":"plasma","version":"6.8.4.","commit":"47de3c33ef1c5a33affba0900509f914ac35b270","title":"plasma updated to 6.8.4.","summary":"bump to 6.8.4."},
+  {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"","version":"","commit":"4aeefb83dcdc1cbd7399395d06854ce28a1ab2f2","title":"wcslib: Adjusting BUILD.","summary":"wcslib: Adjusting BUILD."},
+  {"date":"2026-12-01","category":"Moonbase","repository":"other","module":"dosbox-x","version":"2026.12.01 + update WEBSITE","commit":"eb8f3aaf90896243f97749128c70d0828a7a505b","title":"dosbox-x updated to 2026.12.01 + update WEBSITE","summary":"version bumped to 2026.12.01 + update WEBSITE"}
 ]
