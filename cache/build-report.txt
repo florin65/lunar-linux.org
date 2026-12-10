@@ -1,12 +1,12 @@
 Website build report
-Date: 2026-12-09 10:18:01
-Status: completed
+Date: 2026-12-10 09:36:35
+Status: completed with warnings
 
 Problems
+  dynamic data: daily ISO metadata refresh failed (exit 28); preserving ./docs/data/daily-iso.json
 
-  none
 Dynamic Data
-  warnings: 0
+  warnings: 1
 
 Editorial News
   warnings: 0

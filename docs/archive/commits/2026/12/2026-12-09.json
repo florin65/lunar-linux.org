@@ -1,0 +1,16 @@
+[
+  {"date":"2026-12-09","category":"Moonbase","repository":"core","module":"lunar","version":"63 (#4447)","commit":"be7c5165f38088b1bc6482d5985dfd3e80a9c617","title":"lunar updated to 63 (#4447)","summary":"version bumped to 63 (#4447)"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"re2","version":"2026.12.08","commit":"24a8c0385f24dd3d6eff048b175fc4ce4bff11b0","title":"re2 updated to 2026.12.08","summary":"version bumped to 2026.12.08"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"jenkins","version":"2.594","commit":"37ea8914702e43f67eb2490d43ce26316aee7538","title":"jenkins updated to 2.594","summary":"version bumped to 2.594"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"httpd","version":"2.4.72","commit":"48e957392f19abdb0312c2ccec0e4eda4ae8e7c2","title":"httpd updated to 2.4.72","summary":"version bumped to 2.4.72"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"go","version":"1.27.5","commit":"b422ca7920b88e3824cbc3368a67ab1349b6c418","title":"go updated to 1.27.5","summary":"version bumped to 1.27.5"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"qslite","version":"3.55.0","commit":"b785834375dc6920b45dc185d1cbeb2d443697df","title":"qslite updated to 3.55.0","summary":"version bumped to 3.55.0"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"mkvtoolnix","version":"104.0","commit":"bbafdd19067d54d8e428690a35aed9e57ecbc0ff","title":"mkvtoolnix updated to 104.0","summary":"version bumped to 104.0"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"freetds","version":"1.6.2","commit":"d01e9eac8345245780d3b502fffff6001920c529","title":"freetds updated to 1.6.2","summary":"version bumped to 1.6.2"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"atuin","version":"18.27.0 + disable AI/pnpm","commit":"d731d803cd815e2c96b26241cddc2fc4f5bef25c","title":"atuin updated to 18.27.0 + disable AI/pnpm","summary":"version bumped to 18.27.0 + disable AI/pnpm"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"tmux","version":"3.8a","commit":"e5119366912be4db511fd893ae00cc826cfdb1e1","title":"tmux updated to 3.8a","summary":"version bumped to 3.8a"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"lrzip","version":"0.7.4","commit":"f12a859480c487562b96041d5e0e0da21eb6f503","title":"lrzip updated to 0.7.4","summary":"version bumped to 0.7.4"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"jxrlib","version":"1.4.8","commit":"f660f1a45d9dabca2e68647a8f529dd62e3c407e","title":"jxrlib updated to 1.4.8","summary":"version bumped to 1.4.8"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"Revert \"qslite","version":"3.55.0\"","commit":"f9db90074bb6b6ab98d8cc739bdabcc1ff18d52c","title":"Revert \"qslite updated to 3.55.0\"","summary":"version bumped to 3.55.0\""},
+  {"date":"2026-12-09","category":"Moonbase","repository":"xorg","module":"xterm","version":"414","commit":"bc115254d7b7ff17deeb0a7cd900643974d4247e","title":"xterm updated to 414","summary":"version bumped to 414"}
+]
