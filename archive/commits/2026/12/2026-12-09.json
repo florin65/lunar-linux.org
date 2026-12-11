@@ -12,5 +12,7 @@
   {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"lrzip","version":"0.7.4","commit":"f12a859480c487562b96041d5e0e0da21eb6f503","title":"lrzip updated to 0.7.4","summary":"version bumped to 0.7.4"},
   {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"jxrlib","version":"1.4.8","commit":"f660f1a45d9dabca2e68647a8f529dd62e3c407e","title":"jxrlib updated to 1.4.8","summary":"version bumped to 1.4.8"},
   {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"Revert \"qslite","version":"3.55.0\"","commit":"f9db90074bb6b6ab98d8cc739bdabcc1ff18d52c","title":"Revert \"qslite updated to 3.55.0\"","summary":"version bumped to 3.55.0\""},
-  {"date":"2026-12-09","category":"Moonbase","repository":"xorg","module":"xterm","version":"414","commit":"bc115254d7b7ff17deeb0a7cd900643974d4247e","title":"xterm updated to 414","summary":"version bumped to 414"}
+  {"date":"2026-12-09","category":"Moonbase","repository":"xorg","module":"xterm","version":"414","commit":"bc115254d7b7ff17deeb0a7cd900643974d4247e","title":"xterm updated to 414","summary":"version bumped to 414"},
+  {"date":"2026-12-09","category":"Moonbase","repository":"gnome3","module":"bubblewrap","version":"0.13.1.","commit":"300253524f853f60b2a41b338f0515e93f44995a","title":"bubblewrap updated to 0.13.1.","summary":"bump to 0.13.1."},
+  {"date":"2026-12-09","category":"Moonbase","repository":"other","module":"","version":"","commit":"3302a281000c23ae6b3d0214fceb46c81a2e14c7","title":"opam: Adjusting DEPENDS.","summary":"opam: Adjusting DEPENDS."}
 ]
