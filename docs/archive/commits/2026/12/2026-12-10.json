@@ -15,5 +15,7 @@
   {"date":"2026-12-10","category":"Moonbase","repository":"other","module":"ghostscript","version":"10.08.1","commit":"ddbcbbba40926b8deeee88c0c748151f7ad8a578","title":"ghostscript updated to 10.08.1","summary":"version bumped to 10.08.1"},
   {"date":"2026-12-10","category":"Moonbase","repository":"xfce","module":"orage","version":"4.20.4","commit":"0b1003fd034c340333726a912d00b061171182b0","title":"orage updated to 4.20.4","summary":"version bumped to 4.20.4"},
   {"date":"2026-12-10","category":"Moonbase","repository":"xfce","module":"xfdesktop","version":"4.20.3","commit":"b85c7a34d74e65fde92497c09340c5482bd158b7","title":"xfdesktop updated to 4.20.3","summary":"version bumped to 4.20.3"},
-  {"date":"2026-12-10","category":"Moonbase","repository":"xorg","module":"mesa-lib","version":"26.3.2","commit":"75047f2118d042155e4116bffc6dfa25c5c1b80c","title":"mesa-lib updated to 26.3.2","summary":"version bumped to 26.3.2"}
+  {"date":"2026-12-10","category":"Moonbase","repository":"xorg","module":"mesa-lib","version":"26.3.2","commit":"75047f2118d042155e4116bffc6dfa25c5c1b80c","title":"mesa-lib updated to 26.3.2","summary":"version bumped to 26.3.2"},
+  {"date":"2026-12-10","category":"Moonbase","repository":"core","module":"","version":"","commit":"c85e9347b903242eaad8d7d10bc3c459ba2b1b5b","title":"gcc: Disable fixincludes with --disable-fixincludes (#4452)","summary":"gcc: Disable fixincludes with --disable-fixincludes (#4452)"},
+  {"date":"2026-12-10","category":"Moonbase","repository":"core","module":"","version":"","commit":"fc4b278fa08d49bd5841ae8ffd0b7b649f3ddd79","title":"glibc: Stop running gcc's mkheaders in POST_INSTALL (#4453)","summary":"glibc: Stop running gcc's mkheaders in POST_INSTALL (#4453)"}
 ]
