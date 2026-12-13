@@ -38,5 +38,7 @@
   {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"","version":"","commit":"dc9acad5d07421086425a782196972380263a924","title":"fix: satisfy lint and CI checks for PR #7741","summary":"fix: satisfy lint and CI checks for PR #7741"},
   {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"","version":"","commit":"ddee969f437aee7795f26f8f01be434a8d601f35","title":"bitcoin: install into /usr, drop dead autotools switches","summary":"bitcoin: install into /usr, drop dead autotools switches"},
   {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"grafana","version":"13.4.0","commit":"e8b6044c7eb2e2d9d7fd71f91cedbe4d4be9fa51","title":"grafana updated to 13.4.0","summary":"bump to 13.4.0"},
-  {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"","version":"","commit":"e8ea24c54cf657c8e574ba2ed02b67f5a7756ebe","title":"fix: satisfy lint and CI checks for PR #7831","summary":"fix: satisfy lint and CI checks for PR #7831"}
+  {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"","version":"","commit":"e8ea24c54cf657c8e574ba2ed02b67f5a7756ebe","title":"fix: satisfy lint and CI checks for PR #7831","summary":"fix: satisfy lint and CI checks for PR #7831"},
+  {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"game-music-emu","version":"0.6.6.","commit":"5b7a320cc23ce9eee1fe8a363e208d3ebebfba32","title":"game-music-emu updated to 0.6.6.","summary":"bump to 0.6.6."},
+  {"date":"2026-12-11","category":"Moonbase","repository":"other","module":"","version":"","commit":"da3c2f95ca047e24b99b126d5cd5b685dcbfd9c0","title":"gst-plugins-bad: Add missing sha256.","summary":"gst-plugins-bad: Add missing sha256."}
 ]
