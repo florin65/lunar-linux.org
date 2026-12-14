@@ -58,6 +58,16 @@
           <tbody>
             <tr>
               <td class="news-meta">
+                <time datetime="2026-12-14T15:00">2026-12-14 15:00</time>
+                <span>Documentation</span>
+              </td>
+              <td class="news-content">
+                <a class="news-title-link" href="news/2026-12-14-official-lunar-site-launch.html">Ratler launched the new Lunar Linux offical site</a>
+                <p>The new official Lunar Linux site is live now. </p>
+              </td>
+            </tr>
+            <tr>
+              <td class="news-meta">
                 <time datetime="2026-11-22T09:15">2026-11-22 09:15</time>
                 <span>Development</span>
               </td>
@@ -114,16 +124,6 @@
               <td class="news-content">
                 <a class="news-title-link" href="news/2026-07-18-lss-documentation-published.html">LSS documentation published</a>
                 <p>A new Lunar Scripts System documentation set is now available on the Lunar Linux Website.</p>
-              </td>
-            </tr>
-            <tr>
-              <td class="news-meta">
-                <time datetime="2026-07-12T18:55">2026-07-12 18:55</time>
-                <span>Documentation</span>
-              </td>
-              <td class="news-content">
-                <a class="news-title-link" href="news/2026-07-12-lss-principles-published.html">The Principles of LSS published</a>
-                <p>The first public document in the new Lunar Scripts System documentation area has been published.</p>
               </td>
             </tr>
             <tr>
@@ -236,184 +236,268 @@
           </thead>
           <tbody>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/2ea8567b96d88e098c3273bac977b4a074bf2dbb" target="_blank" rel="noopener">2ea8567b96d88e098c3273bac977b4a074bf2dbb</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/014d4b1320538a01d6afce0b62b2100e377e6118" target="_blank" rel="noopener">014d4b1320538a01d6afce0b62b2100e377e6118</a></td>
               <td class="repository-name">core</td>
-              <td class="module-name">glibc</td>
-              <td class="commit-comment">glibc: Skip the ldconfig hardlink on merged /usr (#4459)</td>
+              <td class="module-name">lunar</td>
+              <td class="commit-comment">version bumped to 66 (#4483)</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/7cfdb36e265c34dad4dccf4f4dc2d834ecb57bb0" target="_blank" rel="noopener">7cfdb36e265c34dad4dccf4f4dc2d834ecb57bb0</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/0bfc78b9ebef1e39268590ed71a872fe42df649a" target="_blank" rel="noopener">0bfc78b9ebef1e39268590ed71a872fe42df649a</a></td>
               <td class="repository-name">core</td>
-              <td class="module-name">util-linux</td>
-              <td class="commit-comment">util-linux: Build chfn/chsh only with Linux-PAM, install with install_destdir (#4458)</td>
+              <td class="module-name">xfsprogs</td>
+              <td class="commit-comment">xfsprogs: Scrub failure reports without sendmail, optional python-dbus (#4465)</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/a5805a3f5c99e87e73c1a28bf56824d60bf152fe" target="_blank" rel="noopener">a5805a3f5c99e87e73c1a28bf56824d60bf152fe</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/1ea3e1f31a7e7ab36a2df0ceecaa6c37e15c4ec0" target="_blank" rel="noopener">1ea3e1f31a7e7ab36a2df0ceecaa6c37e15c4ec0</a></td>
               <td class="repository-name">core</td>
-              <td class="module-name">linux-firmware</td>
-              <td class="commit-comment">linux-firmware: Install with install_destdir (#4460)</td>
+              <td class="module-name">lunar</td>
+              <td class="commit-comment">lunar: Rewrite description and use https for WEB_SITE.</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/56e4abea3d04bbcfd6e652f717847d4c5976302e" target="_blank" rel="noopener">56e4abea3d04bbcfd6e652f717847d4c5976302e</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/48ccb4d2d127be7bf54828ca7e55d64c8006f86a" target="_blank" rel="noopener">48ccb4d2d127be7bf54828ca7e55d64c8006f86a</a></td>
+              <td class="repository-name">core</td>
+              <td class="module-name">fhs, shadow, util-linux</td>
+              <td class="commit-comment">fhs, shadow, util-linux: Fix /root, /etc/shadow and wall permissions (#4482)</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/712d266b230fb76d813bb00e892389a9e7074291" target="_blank" rel="noopener">712d266b230fb76d813bb00e892389a9e7074291</a></td>
+              <td class="repository-name">core</td>
+              <td class="module-name">mdadm</td>
+              <td class="commit-comment">mdadm: Report monitor events to the journal (#4464)</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/71cf3208039e68036d9a849285a388374b4c1f39" target="_blank" rel="noopener">71cf3208039e68036d9a849285a388374b4c1f39</a></td>
+              <td class="repository-name">core</td>
+              <td class="module-name">lunar</td>
+              <td class="commit-comment">lunar: Fix lget description.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/72dbff5b4f08bb8dba00d96adf5f54c1384c8d4a" target="_blank" rel="noopener">72dbff5b4f08bb8dba00d96adf5f54c1384c8d4a</a></td>
+              <td class="repository-name">core</td>
+              <td class="module-name">lvm2</td>
+              <td class="commit-comment">lvm2: Stop pulling in systemd-udev-settle from lvm.service (#4463)</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-core/commit/b6af88d9982d942b215f568b7808cbadf3160b54" target="_blank" rel="noopener">b6af88d9982d942b215f568b7808cbadf3160b54</a></td>
+              <td class="repository-name">core</td>
+              <td class="module-name">systemd</td>
+              <td class="commit-comment">systemd: Add Lunar's preset policy (#4462)</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/749282634d2ad3983e7a0a66fbab25a9b340ea28" target="_blank" rel="noopener">749282634d2ad3983e7a0a66fbab25a9b340ea28</a></td>
               <td class="repository-name">kde</td>
-              <td class="module-name">kwin</td>
-              <td class="commit-comment">kwin: Flesh out DEPENDS.</td>
+              <td class="module-name">krdc</td>
+              <td class="commit-comment">krdc: Adding switch to BUILD.</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/9452e828f71cf41b77a95191c0665c417cc12ab2" target="_blank" rel="noopener">9452e828f71cf41b77a95191c0665c417cc12ab2</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/8c6948ac384f64d0c8b30d9b5775c15aac7c1ed7" target="_blank" rel="noopener">8c6948ac384f64d0c8b30d9b5775c15aac7c1ed7</a></td>
               <td class="repository-name">kde</td>
-              <td class="module-name">frameworks</td>
-              <td class="commit-comment">bump to 6.33.0.</td>
+              <td class="module-name">qt-creator</td>
+              <td class="commit-comment">bump to 21.0.0.</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/98bbedec19518e9fe8350ae2a9d00a3c41cb30d2" target="_blank" rel="noopener">98bbedec19518e9fe8350ae2a9d00a3c41cb30d2</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/b9a991c0dee9f050a8273759dc252e6191bb2984" target="_blank" rel="noopener">b9a991c0dee9f050a8273759dc252e6191bb2984</a></td>
               <td class="repository-name">kde</td>
-              <td class="module-name">spectale</td>
-              <td class="commit-comment">spectale: Add missing depends.</td>
+              <td class="module-name">kdeconnect-kde</td>
+              <td class="commit-comment">kdeconnect-kde: Add missing depends and remove invalid switch.</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/a7830f41d1962fa703c8a8f4cc91c0aba9ffe4db" target="_blank" rel="noopener">a7830f41d1962fa703c8a8f4cc91c0aba9ffe4db</a></td>
-              <td class="repository-name">kde</td>
-              <td class="module-name">kholidays</td>
-              <td class="commit-comment">kholidays: Removing patch.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/04f894fa45c12d847ef0d719c50023f6e39a15d3" target="_blank" rel="noopener">04f894fa45c12d847ef0d719c50023f6e39a15d3</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-flit-core</td>
-              <td class="commit-comment">version bumped to 4.2.0</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/125a1d3a5722aeecbb8a5f5494996fec7f597236" target="_blank" rel="noopener">125a1d3a5722aeecbb8a5f5494996fec7f597236</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/1206cd431bc50cace9b05205e5ab67aebdc42294" target="_blank" rel="noopener">1206cd431bc50cace9b05205e5ab67aebdc42294</a></td>
               <td class="repository-name">other</td>
               <td class="module-name">python-packaging</td>
-              <td class="commit-comment">python-packaging: improvements</td>
+              <td class="commit-comment">bump to 26.4 and reverting DEPENDS/BUILD back</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/25ac6cb70c57d593711e9358e670920750744df8" target="_blank" rel="noopener">25ac6cb70c57d593711e9358e670920750744df8</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/1a165631bc4b9bec9e743ccdf230a10c9b73e452" target="_blank" rel="noopener">1a165631bc4b9bec9e743ccdf230a10c9b73e452</a></td>
               <td class="repository-name">other</td>
-              <td class="module-name">python-pyproject-metadata</td>
-              <td class="commit-comment">python-pyproject-metadata: Validation and generation of Python project metadata</td>
+              <td class="module-name">python-reportlab</td>
+              <td class="commit-comment">version bumped to 5.1.3</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/27236d301bb407084f593d661b578d555951ab81" target="_blank" rel="noopener">27236d301bb407084f593d661b578d555951ab81</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/251e6b29c55771b303b6050a344127324fa41efb" target="_blank" rel="noopener">251e6b29c55771b303b6050a344127324fa41efb</a></td>
               <td class="repository-name">other</td>
-              <td class="module-name">python-installer</td>
-              <td class="commit-comment">version bumped to 1.1.0</td>
+              <td class="module-name">enchant</td>
+              <td class="commit-comment">version bumped to 2.8.22</td>
             </tr>
             <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/2d40e784c2be9c9fda7e627677cd75ee876931a9" target="_blank" rel="noopener">2d40e784c2be9c9fda7e627677cd75ee876931a9</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">egl-wayland2</td>
-              <td class="commit-comment">egl-wayland2: Forgot to modify the json.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/321c4b5ecc3250d3d1707135a0d43a23ac2ebc5e" target="_blank" rel="noopener">321c4b5ecc3250d3d1707135a0d43a23ac2ebc5e</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-pip</td>
-              <td class="commit-comment">python-pip: remove an implicit depend</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/4117eb456d5cfc60f92fac96947e439916fce2ea" target="_blank" rel="noopener">4117eb456d5cfc60f92fac96947e439916fce2ea</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">Small tweaks</td>
-              <td class="commit-comment">Small tweaks</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/472c8b5e30b8076a902df482585421a218ff7aa1" target="_blank" rel="noopener">472c8b5e30b8076a902df482585421a218ff7aa1</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">egl-wayland2</td>
-              <td class="commit-comment">egl-wayland2: Don't need this one.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/5b7f9e1d0e0d3de728c87e07c5e354681849b353" target="_blank" rel="noopener">5b7f9e1d0e0d3de728c87e07c5e354681849b353</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">atuin</td>
-              <td class="commit-comment">version bumped to 18.28.0</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/77963993641d54e6dc35e9fee50f262e08ac10fb" target="_blank" rel="noopener">77963993641d54e6dc35e9fee50f262e08ac10fb</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-idna</td>
-              <td class="commit-comment">python-idna: improvements and depends fix</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/7b2c1519f44e87c687e87ce65b69d3c88bc4c8a3" target="_blank" rel="noopener">7b2c1519f44e87c687e87ce65b69d3c88bc4c8a3</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">lunar-init</td>
-              <td class="commit-comment">lunar-init: Removing, Lunar has used systemd for years. (#7958)</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/7c3bb49c763b50bbc90d3e327872e361ae92c10b" target="_blank" rel="noopener">7c3bb49c763b50bbc90d3e327872e361ae92c10b</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">xinetd</td>
-              <td class="commit-comment">xinetd: Fix build with GCC 15.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/7e5203cf0080e1a9647382e5ef10ed13c7c9218b" target="_blank" rel="noopener">7e5203cf0080e1a9647382e5ef10ed13c7c9218b</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-tomli</td>
-              <td class="commit-comment">python-tomli: move it to crater</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/835f644a300821767b97c39f386194b9f4a4bba7" target="_blank" rel="noopener">835f644a300821767b97c39f386194b9f4a4bba7</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-charset-normalizer</td>
-              <td class="commit-comment">python-charset-normalizer: A character iset encoding normalizer for Python</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/8bc5dfbf83abda97843d042d0756d919b2982660" target="_blank" rel="noopener">8bc5dfbf83abda97843d042d0756d919b2982660</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-pyproject-hooks</td>
-              <td class="commit-comment">version bumped to 1.3.3</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/904a776aa0b93baae0bad356e1c914bfc871dfec" target="_blank" rel="noopener">904a776aa0b93baae0bad356e1c914bfc871dfec</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-requests</td>
-              <td class="commit-comment">python-requests: improved and fix the build and install</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/961d461a2bc2e253bf00f1c1e42f5693d1793d4f" target="_blank" rel="noopener">961d461a2bc2e253bf00f1c1e42f5693d1793d4f</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-sortedcontainers</td>
-              <td class="commit-comment">python-sortedcontainers: improvements.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/a4fd9f35607b2fbc904e3c38e1f5b436e2d4ec10" target="_blank" rel="noopener">a4fd9f35607b2fbc904e3c38e1f5b436e2d4ec10</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">chkconfig</td>
-              <td class="commit-comment">chkconfig: Removing, Lunar has used systemd for years.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/db4bb6e636c51506e2a2c2a7b5f38d91bb9f2a09" target="_blank" rel="noopener">db4bb6e636c51506e2a2c2a7b5f38d91bb9f2a09</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">python-pip</td>
-              <td class="commit-comment">version bumped to 26.3.1</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/ef053f4e448dfec7fd57320c983eea9341a2a3a8" target="_blank" rel="noopener">ef053f4e448dfec7fd57320c983eea9341a2a3a8</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">egl-wayland2</td>
-              <td class="commit-comment">egl-wayland2: Adding.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/f1b993beb1f64802030843dd335ac8a4113de1ec" target="_blank" rel="noopener">f1b993beb1f64802030843dd335ac8a4113de1ec</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">xinetd</td>
-              <td class="commit-comment">xinetd: reload via systemd, reload on module removal</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/5b7a320cc23ce9eee1fe8a363e208d3ebebfba32" target="_blank" rel="noopener">5b7a320cc23ce9eee1fe8a363e208d3ebebfba32</a></td>
-              <td class="repository-name">other</td>
-              <td class="module-name">game-music-emu</td>
-              <td class="commit-comment">bump to 0.6.6.</td>
-            </tr>
-            <tr>
-              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/da3c2f95ca047e24b99b126d5cd5b685dcbfd9c0" target="_blank" rel="noopener">da3c2f95ca047e24b99b126d5cd5b685dcbfd9c0</a></td>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/2b1624b5739b47f0c7d00368ef9c0a0f65ca8585" target="_blank" rel="noopener">2b1624b5739b47f0c7d00368ef9c0a0f65ca8585</a></td>
               <td class="repository-name">other</td>
               <td class="module-name">gst-plugins-bad</td>
-              <td class="commit-comment">gst-plugins-bad: Add missing sha256.</td>
+              <td class="commit-comment">gst-plugins-bad: add optional depend fro gobject-introspection</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/30cf16e0f99625d2206b22e813cd3dcd4ba194fd" target="_blank" rel="noopener">30cf16e0f99625d2206b22e813cd3dcd4ba194fd</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">weechat</td>
+              <td class="commit-comment">version bumped to 4.10.6</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/456b9015fb7d0f8c4f8e5b6e67d5fae99abe5ac5" target="_blank" rel="noopener">456b9015fb7d0f8c4f8e5b6e67d5fae99abe5ac5</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">gst-plugins-good</td>
+              <td class="commit-comment">gst-plugins-good: small tweaks</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/4975c4299200aa35858b78731ae4e10da59e89b4" target="_blank" rel="noopener">4975c4299200aa35858b78731ae4e10da59e89b4</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">fluidsynth</td>
+              <td class="commit-comment">version bumped to 2.6.4</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/4ffe6cc1e941fdd8e788c798e2523bca2fb2d9bc" target="_blank" rel="noopener">4ffe6cc1e941fdd8e788c798e2523bca2fb2d9bc</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-regex</td>
+              <td class="commit-comment">version bumped to 2026.12.10</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/57829646d2c2fa207ad1c6ab728f24ea6f22d98d" target="_blank" rel="noopener">57829646d2c2fa207ad1c6ab728f24ea6f22d98d</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">watchexec</td>
+              <td class="commit-comment">version bumped to 2.9.1</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/5832893c38e310e0e85fb320c073928b920fb551" target="_blank" rel="noopener">5832893c38e310e0e85fb320c073928b920fb551</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">libei</td>
+              <td class="commit-comment">version bumped to 1.6.0</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/59ced09bc7449cd2225d0e65487bf338f90bb6f2" target="_blank" rel="noopener">59ced09bc7449cd2225d0e65487bf338f90bb6f2</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-pybluez</td>
+              <td class="commit-comment">python-pybluez: Rework all scripts and switch to a git version.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/5b02d836a47ac45710b3e9e1668a36a7c8c67e62" target="_blank" rel="noopener">5b02d836a47ac45710b3e9e1668a36a7c8c67e62</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">yt-dlp</td>
+              <td class="commit-comment">version bumped to 2026.12.12</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/5bc7dd30564e6d74b1ba6f62cc7b27a20e78fbdf" target="_blank" rel="noopener">5bc7dd30564e6d74b1ba6f62cc7b27a20e78fbdf</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">qemu</td>
+              <td class="commit-comment">qemu: it depends on python-distlib</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/70574f0afc739471fcf1012f614b2fe35d4f2c7f" target="_blank" rel="noopener">70574f0afc739471fcf1012f614b2fe35d4f2c7f</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">spice-gtk</td>
+              <td class="commit-comment">version bumped to 0.43</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/7ade8c63809ec434a8723872919fd33b24eccfe3" target="_blank" rel="noopener">7ade8c63809ec434a8723872919fd33b24eccfe3</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">meson-python</td>
+              <td class="commit-comment">meson-python: A back-end built on top of the Meson build system</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/830bae9dfbbfe391f1680b09b6c05c5df4d1a50b" target="_blank" rel="noopener">830bae9dfbbfe391f1680b09b6c05c5df4d1a50b</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">spandsp</td>
+              <td class="commit-comment">bump to 3.1.2.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/8c0a845f5021493bb50f518137f2e8ed42f51245" target="_blank" rel="noopener">8c0a845f5021493bb50f518137f2e8ed42f51245</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">gst-plugins-good</td>
+              <td class="commit-comment">gst-plugins-good: small tweaks</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/8ef1d3292e4590c113c7d6202b4626a9cafc06f1" target="_blank" rel="noopener">8ef1d3292e4590c113c7d6202b4626a9cafc06f1</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-distlib</td>
+              <td class="commit-comment">python-distlib: Low-level Python packaging and distribution utilities</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/94b33572c98e1a6c03dfbe8fa2e27f8c0298a3e0" target="_blank" rel="noopener">94b33572c98e1a6c03dfbe8fa2e27f8c0298a3e0</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">spice; add some patches and fix the build</td>
+              <td class="commit-comment">spice; add some patches and fix the build</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/a474625fdfef06c85007c297d4cf53f3ee2261a6" target="_blank" rel="noopener">a474625fdfef06c85007c297d4cf53f3ee2261a6</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">gstremer</td>
+              <td class="commit-comment">gstremer: added optional depend on gobject-introspection</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/ad0185d998a91774e4aa4728b03c166eb1dfb401" target="_blank" rel="noopener">ad0185d998a91774e4aa4728b03c166eb1dfb401</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-pycurl</td>
+              <td class="commit-comment">version bumped to 7.49.1</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/b1af988d284f915581bd5b6eccf50b6d2372fcf3" target="_blank" rel="noopener">b1af988d284f915581bd5b6eccf50b6d2372fcf3</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">gst-plugins-base; add optional depend on gobject-introspection</td>
+              <td class="commit-comment">gst-plugins-base; add optional depend on gobject-introspection</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/c82bb37b44f0e948236e2feb0e6aaeda749242ae" target="_blank" rel="noopener">c82bb37b44f0e948236e2feb0e6aaeda749242ae</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-hypothesis</td>
+              <td class="commit-comment">python-hypothesis: add a missing depend</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/d15343f8b59533c1d9f14e5551aa3820d6a2c3c3" target="_blank" rel="noopener">d15343f8b59533c1d9f14e5551aa3820d6a2c3c3</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-idna</td>
+              <td class="commit-comment">python-idna: Fix typo in DEPENDS.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/d7e1fdbbd932b4ec7482a0b674a92da9968d5f9f" target="_blank" rel="noopener">d7e1fdbbd932b4ec7482a0b674a92da9968d5f9f</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">gst-plugins-base</td>
+              <td class="commit-comment">gst-plugins-base: fix the data typo</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/de24f01329e5d3ad9d5c0600f0ce94302cd76b6d" target="_blank" rel="noopener">de24f01329e5d3ad9d5c0600f0ce94302cd76b6d</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">bluez-5</td>
+              <td class="commit-comment">bluez-5: Correct permissions on /etc/bluetooth.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/e08204444aae54d7257d83c0cfef6d98dc4cdf8f" target="_blank" rel="noopener">e08204444aae54d7257d83c0cfef6d98dc4cdf8f</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">python-idna</td>
+              <td class="commit-comment">bump to 3.22 and reverting BUILD/DEPENDS to</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-other/commit/f77f2d281fc4d159427168034163dd7be9589796" target="_blank" rel="noopener">f77f2d281fc4d159427168034163dd7be9589796</a></td>
+              <td class="repository-name">other</td>
+              <td class="module-name">fdupes</td>
+              <td class="commit-comment">version bumped to 2.5.2</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-xfce/commit/bf2f5d5c9bd3c4be3df899b6e05c1979967d958e" target="_blank" rel="noopener">bf2f5d5c9bd3c4be3df899b6e05c1979967d958e</a></td>
+              <td class="repository-name">xfce</td>
+              <td class="module-name">thunar</td>
+              <td class="commit-comment">version bumped to 4.20.11</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-xorg/commit/d2809d231f35815f9d2df4f630f69bdbb40465fb" target="_blank" rel="noopener">d2809d231f35815f9d2df4f630f69bdbb40465fb</a></td>
+              <td class="repository-name">xorg</td>
+              <td class="module-name">libglvnd</td>
+              <td class="commit-comment">version bumped to 1.7.1</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/0da45ab62c4eae40837b3d09e8855749f639c7bc" target="_blank" rel="noopener">0da45ab62c4eae40837b3d09e8855749f639c7bc</a></td>
+              <td class="repository-name">kde</td>
+              <td class="module-name">neochat</td>
+              <td class="commit-comment">neochat: Add missing depends.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/7a7c16d939f78272971b38c9348f2cb8db5de019" target="_blank" rel="noopener">7a7c16d939f78272971b38c9348f2cb8db5de019</a></td>
+              <td class="repository-name">kde</td>
+              <td class="module-name">qt6-quick3d</td>
+              <td class="commit-comment">qt6-quick3d: Add missing depends.</td>
+            </tr>
+            <tr>
+              <td class="commit-id"><a href="https://github.com/lunar-linux/moonbase-kde/commit/c88ec7554e73b6b636b33a7ca37e272eb4352c83" target="_blank" rel="noopener">c88ec7554e73b6b636b33a7ca37e272eb4352c83</a></td>
+              <td class="repository-name">kde</td>
+              <td class="module-name">union</td>
+              <td class="commit-comment">union: Adjusting BUILD.</td>
             </tr>
           </tbody>
         </table>

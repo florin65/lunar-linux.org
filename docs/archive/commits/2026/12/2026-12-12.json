@@ -26,5 +26,8 @@
   {"date":"2026-12-12","category":"Moonbase","repository":"other","module":"","version":"","commit":"a4fd9f35607b2fbc904e3c38e1f5b436e2d4ec10","title":"chkconfig: Removing, Lunar has used systemd for years.","summary":"chkconfig: Removing, Lunar has used systemd for years."},
   {"date":"2026-12-12","category":"Moonbase","repository":"other","module":"python-pip","version":"26.3.1","commit":"db4bb6e636c51506e2a2c2a7b5f38d91bb9f2a09","title":"python-pip updated to 26.3.1","summary":"version bumped to 26.3.1"},
   {"date":"2026-12-12","category":"Moonbase","repository":"other","module":"","version":"","commit":"ef053f4e448dfec7fd57320c983eea9341a2a3a8","title":"egl-wayland2: Adding.","summary":"egl-wayland2: Adding."},
-  {"date":"2026-12-12","category":"Moonbase","repository":"other","module":"","version":"","commit":"f1b993beb1f64802030843dd335ac8a4113de1ec","title":"xinetd: reload via systemd, reload on module removal","summary":"xinetd: reload via systemd, reload on module removal"}
+  {"date":"2026-12-12","category":"Moonbase","repository":"other","module":"","version":"","commit":"f1b993beb1f64802030843dd335ac8a4113de1ec","title":"xinetd: reload via systemd, reload on module removal","summary":"xinetd: reload via systemd, reload on module removal"},
+  {"date":"2026-12-12","category":"Moonbase","repository":"kde","module":"","version":"","commit":"0da45ab62c4eae40837b3d09e8855749f639c7bc","title":"neochat: Add missing depends.","summary":"neochat: Add missing depends."},
+  {"date":"2026-12-12","category":"Moonbase","repository":"kde","module":"","version":"","commit":"7a7c16d939f78272971b38c9348f2cb8db5de019","title":"qt6-quick3d: Add missing depends.","summary":"qt6-quick3d: Add missing depends."},
+  {"date":"2026-12-12","category":"Moonbase","repository":"kde","module":"","version":"","commit":"c88ec7554e73b6b636b33a7ca37e272eb4352c83","title":"union: Adjusting BUILD.","summary":"union: Adjusting BUILD."}
 ]
