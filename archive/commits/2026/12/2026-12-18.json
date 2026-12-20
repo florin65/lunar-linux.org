@@ -56,5 +56,8 @@
   {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"python-sip","version":"6.17.4","commit":"edb41a2f6f96a2efebeb4244eab1cfba066b3282","title":"python-sip updated to 6.17.4","summary":"version bumped to 6.17.4"},
   {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"atuin","version":"18.29.0","commit":"f12f833b8859f67dc378732855d8e718fd5857d9","title":"atuin updated to 18.29.0","summary":"version bumped to 18.29.0"},
   {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"ImageMagick","version":"7.1.2.38","commit":"f53a4bd8995098a097ed8af7f93a8c5382cd3d09","title":"ImageMagick updated to 7.1.2.38","summary":"version bumped to 7.1.2.38"},
-  {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"","version":"","commit":"faef0bf47829d4fdeb76945de2767670f13bf3d4","title":"kmscon: it depends on rustc now","summary":"kmscon: it depends on rustc now"}
+  {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"","version":"","commit":"faef0bf47829d4fdeb76945de2767670f13bf3d4","title":"kmscon: it depends on rustc now","summary":"kmscon: it depends on rustc now"},
+  {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"","version":"","commit":"1b93c2aa53352fc9e55432444177983632d63981","title":"zarith: Adjusting BUILD.","summary":"zarith: Adjusting BUILD."},
+  {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"","version":"","commit":"4ba124ca13d425de46a5ddd73c0f56acbef0fae6","title":"kitty: Add missing depends shaderc.","summary":"kitty: Add missing depends shaderc."},
+  {"date":"2026-12-18","category":"Moonbase","repository":"other","module":"apache-log4cxx","version":"2.0.0.","commit":"972ead90678a51ce85f943135c56399e947c7176","title":"apache-log4cxx updated to 2.0.0.","summary":"bump to 2.0.0."}
 ]
