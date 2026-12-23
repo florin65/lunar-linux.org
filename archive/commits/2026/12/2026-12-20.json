@@ -10,5 +10,6 @@
   {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"","version":"","commit":"8b17ee93aaa755df8a26b3b77865c1b6c7d646e8","title":"tinyxml2: Adding, hard depends for kodi bump.","summary":"tinyxml2: Adding, hard depends for kodi bump."},
   {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"","version":"","commit":"b7c43fc713f0291116c3e9e43f9fd69aefca64d7","title":"dune: Adjusting CATALYST.","summary":"dune: Adjusting CATALYST."},
   {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"starship","version":"1.28.1","commit":"c21d5f2a5d882a6b9726f22bb1ff0cc82809975c","title":"starship updated to 1.28.1","summary":"version bumped to 1.28.1"},
-  {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"","version":"","commit":"fb1433cfaf5a905ba9dd5a7cb3c292b67e9d558f","title":"ocaml-cairo: Adjusting DEPENDS.","summary":"ocaml-cairo: Adjusting DEPENDS."}
+  {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"","version":"","commit":"fb1433cfaf5a905ba9dd5a7cb3c292b67e9d558f","title":"ocaml-cairo: Adjusting DEPENDS.","summary":"ocaml-cairo: Adjusting DEPENDS."},
+  {"date":"2026-12-20","category":"Moonbase","repository":"other","module":"linux-lts","version":"6.18.70","commit":"3e2c1f5402bc2e38f943dc66bb02195bf8b17c6a","title":"linux-lts updated to 6.18.70","summary":"version bumped to 6.18.70"}
 ]
