@@ -27,5 +27,6 @@
   {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"","version":"","commit":"ab194e65c71a931e6f1d411f21da72556f7669ad","title":"dune: Reworked BUILD.","summary":"dune: Reworked BUILD."},
   {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"","version":"","commit":"b1fb96787bab545cfde27ef530ef411b3d2b9ef7","title":"CI fix: resolve Jenkins build failure for PR #8099","summary":"CI fix: resolve Jenkins build failure for PR #8099"},
   {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"darktable","version":"5.8.0.","commit":"b33eed0131f19a9596388418869303da5e11d4d5","title":"darktable updated to 5.8.0.","summary":"bump to 5.8.0."},
-  {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"","version":"","commit":"e8e61abc5181266734154c6fb566d4c4f53d327a","title":"meson-python: update module","summary":"meson-python: update module"}
+  {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"","version":"","commit":"e8e61abc5181266734154c6fb566d4c4f53d327a","title":"meson-python: update module","summary":"meson-python: update module"},
+  {"date":"2026-12-22","category":"Moonbase","repository":"other","module":"libarchive","version":"3.8.12","commit":"7f2e6b662f86d9f503aac7f31150a1f54d1cd790","title":"libarchive updated to 3.8.12","summary":"version bumped to 3.8.12"}
 ]
