@@ -1,0 +1,6 @@
+[
+  {"date":"2026-12-24","category":"Moonbase","repository":"gnome3","module":"libgsf","version":"1.14.62","commit":"e48034723817bbe15311eb5271f64a9f374a3aa5","title":"libgsf updated to 1.14.62","summary":"version bumped to 1.14.62"},
+  {"date":"2026-12-24","category":"Moonbase","repository":"other","module":"zvbi","version":"0.2.47","commit":"aa9026b3c62b2505a9583f268c6feea49cb4e53b","title":"zvbi updated to 0.2.47","summary":"version bumped to 0.2.47"},
+  {"date":"2026-12-24","category":"Moonbase","repository":"other","module":"inotify-tools","version":"4.26.310","commit":"b1fbdc129d33980c3be2b1fb8ea7d3b7358e3e5f","title":"inotify-tools updated to 4.26.310","summary":"version bumped to 4.26.310"},
+  {"date":"2026-12-24","category":"Moonbase","repository":"other","module":"conky","version":"1.27.3","commit":"c282aaf7eca55d936fd14cc3e3988d1536f28c73","title":"conky updated to 1.27.3","summary":"version bumped to 1.27.3"}
+]

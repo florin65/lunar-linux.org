@@ -62,5 +62,11 @@
   {"date":"2026-12-23","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"0de5d39758200450b9ef4560cffc0af3c4e9dec9","title":"fontconfig: minor fix on url","summary":"fontconfig: minor fix on url"},
   {"date":"2026-12-23","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"849678fb06041ea7d96214c308d4f7b4474cb78e","title":"fontconfig: fix download URL","summary":"fontconfig: fix download URL"},
   {"date":"2026-12-23","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"8da26ba4814d64cd40d708c379e7a069bf90f4e0","title":"fontconfig: move to lib section","summary":"fontconfig: move to lib section"},
-  {"date":"2026-12-23","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"fc3e306e362ca26e3b9c0819fc9cdd32c74aec14","title":"mesa-lib: update from 26.3.2 to 26.3.3","summary":"mesa-lib: update from 26.3.2 to 26.3.3"}
+  {"date":"2026-12-23","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"fc3e306e362ca26e3b9c0819fc9cdd32c74aec14","title":"mesa-lib: update from 26.3.2 to 26.3.3","summary":"mesa-lib: update from 26.3.2 to 26.3.3"},
+  {"date":"2026-12-23","category":"Moonbase","repository":"gnome3","module":"bubblewrap","version":"0.13.1.","commit":"cd3e42fc9b14e517b6f3337ce4b69ae315cda30b","title":"bubblewrap updated to 0.13.1.","summary":"bump to 0.13.1."},
+  {"date":"2026-12-23","category":"Moonbase","repository":"other","module":"","version":"","commit":"37c31da58c5fcde616c6f5ee72e7966f962d4366","title":"oniguruma: Correct some BUILD swithes.","summary":"oniguruma: Correct some BUILD swithes."},
+  {"date":"2026-12-23","category":"Moonbase","repository":"other","module":"linux-lts","version":"6.18.71","commit":"638ed59d7d065d64f4919aec515c27ffb6a667a0","title":"linux-lts updated to 6.18.71","summary":"version bumped to 6.18.71"},
+  {"date":"2026-12-23","category":"Moonbase","repository":"other","module":"libcec","version":"8.1.7.","commit":"af2051aa391767dfe4745c9adf4b5432be5a645f","title":"libcec updated to 8.1.7.","summary":"bump to 8.1.7."},
+  {"date":"2026-12-23","category":"Moonbase","repository":"other","module":"","version":"","commit":"e57f01b71b4132b8efe11d4208a15ea775b309e8","title":"iana-etc: refresh hash (20261224)","summary":"iana-etc: refresh hash (20261224)"},
+  {"date":"2026-12-23","category":"Moonbase","repository":"other","module":"semver","version":"7.8.6","commit":"fecd1d0bc238b246feb5c62d4a959c9d179ae702","title":"semver updated to 7.8.6","summary":"version bumped to 7.8.6"}
 ]
