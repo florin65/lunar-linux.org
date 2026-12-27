@@ -16,5 +16,7 @@
   {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"python-markdown","version":"3.11.5","commit":"b9d8c7a39a73d34fa07f30cc83784a16f3adb596","title":"python-markdown updated to 3.11.5","summary":"version bumped to 3.11.5"},
   {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"","version":"","commit":"c18ec2d3939159c542a61cb233de8402bbceea9b","title":"dune: A tweak of BUILD and CATALYST.","summary":"dune: A tweak of BUILD and CATALYST."},
   {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"strongswan","version":"6.2.0","commit":"f903a1adb2cf0c107be9fa313c2a17f0abc2c07d","title":"strongswan updated to 6.2.0","summary":"version bumped to 6.2.0"},
-  {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"librelp","version":"2.0.0","commit":"fa927addd920b66d8ad939403ce4e7bd64671fdb","title":"librelp updated to 2.0.0","summary":"version bumped to 2.0.0"}
+  {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"librelp","version":"2.0.0","commit":"fa927addd920b66d8ad939403ce4e7bd64671fdb","title":"librelp updated to 2.0.0","summary":"version bumped to 2.0.0"},
+  {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"","version":"","commit":"4498e29a49a38a65dfe9ec8e29e40571265c529d","title":"ngtcp2: Adding. Will be depends for node.","summary":"ngtcp2: Adding. Will be depends for node."},
+  {"date":"2026-12-25","category":"Moonbase","repository":"other","module":"","version":"","commit":"9ebd046e366080430186801ee5630ebd0a394466","title":"nghttp3: Adding. Will be a depends for ngtcp2.","summary":"nghttp3: Adding. Will be a depends for ngtcp2."}
 ]

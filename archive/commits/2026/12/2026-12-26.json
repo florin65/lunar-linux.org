@@ -1,0 +1,13 @@
+[
+  {"date":"2026-12-26","category":"Moonbase","repository":"core","module":"","version":"","commit":"59cc455ea4c0d23724066b1525952790df09fc6e","title":"dialog: update from 1.3-20250817 to 1.3-20260721 (#4520)","summary":"dialog: update from 1.3-20250817 to 1.3-20260721 (#4520)"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"gnome3","module":"","version":"","commit":"734ca60937f3f5c4f714baae57654e60c431fe99","title":"goffice: update from 0.10.62 to 0.10.63","summary":"goffice: update from 0.10.62 to 0.10.63"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"gnome3","module":"","version":"","commit":"a7f1f809b24744e73d84b63eeb02275f0b13350e","title":"gnumeric: update from 1.12.62 to 1.12.63","summary":"gnumeric: update from 1.12.62 to 1.12.63"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"kde","module":"ktextaddons","version":"2.3.1.","commit":"cd2ba96c6f30d9958f9b0842e26be6b468591a64","title":"ktextaddons updated to 2.3.1.","summary":"bump to 2.3.1."},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"248b103a0ad446e9668f9f10f2cd7f5f95d7e979","title":"ada: Adding, a depends for node.","summary":"ada: Adding, a depends for node."},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"cmocka","version":"2.0.5","commit":"276b23b7968b0d732c6d53f3d1880deb7d801735","title":"cmocka updated to 2.0.5","summary":"version bumped to 2.0.5"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"90df891094098b3d9e3864e60821e6cada732d8a","title":"libjpeg-turbo: update from 3.1.4.1 to 3.2.2","summary":"libjpeg-turbo: update from 3.1.4.1 to 3.2.2"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"b0e159a0909876b6b1063b945e89d4dd6ac1b1eb","title":"memcached: update from 1.6.42 to 1.6.47","summary":"memcached: update from 1.6.42 to 1.6.47"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"df63e3448c8bad4ce16eb8bddae329d4bb480b00","title":"acpica-unix: update web site url","summary":"acpica-unix: update web site url"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"e05af76d1b1c3e9a451b3124374db1a406f90b86","title":"ImageMagick: update from 7.1.2-38 to 7.1.2-39","summary":"ImageMagick: update from 7.1.2-38 to 7.1.2-39"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"ogre","version":"14.6.5","commit":"f8d005f9ed0fada51926214bff3715cbdb7b0e6b","title":"ogre updated to 14.6.5","summary":"version bumped to 14.6.5"}
+]
