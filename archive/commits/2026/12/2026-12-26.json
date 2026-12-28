@@ -9,5 +9,6 @@
   {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"b0e159a0909876b6b1063b945e89d4dd6ac1b1eb","title":"memcached: update from 1.6.42 to 1.6.47","summary":"memcached: update from 1.6.42 to 1.6.47"},
   {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"df63e3448c8bad4ce16eb8bddae329d4bb480b00","title":"acpica-unix: update web site url","summary":"acpica-unix: update web site url"},
   {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"","version":"","commit":"e05af76d1b1c3e9a451b3124374db1a406f90b86","title":"ImageMagick: update from 7.1.2-38 to 7.1.2-39","summary":"ImageMagick: update from 7.1.2-38 to 7.1.2-39"},
-  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"ogre","version":"14.6.5","commit":"f8d005f9ed0fada51926214bff3715cbdb7b0e6b","title":"ogre updated to 14.6.5","summary":"version bumped to 14.6.5"}
+  {"date":"2026-12-26","category":"Moonbase","repository":"other","module":"ogre","version":"14.6.5","commit":"f8d005f9ed0fada51926214bff3715cbdb7b0e6b","title":"ogre updated to 14.6.5","summary":"version bumped to 14.6.5"},
+  {"date":"2026-12-26","category":"Moonbase","repository":"kde","module":"","version":"","commit":"9f50a4d8d9b11925c01022b99dd6cdaa644d5da3","title":"mkt-7: Verifying some depends.","summary":"mkt-7: Verifying some depends."}
 ]
