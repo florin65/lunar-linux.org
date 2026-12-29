@@ -1,0 +1,7 @@
+[
+  {"date":"2026-12-28","category":"Moonbase","repository":"core","module":"","version":"","commit":"463b3a0a1952d1812b89e493bf4ef66fcf5e2853","title":"grub2: Fix the build on aarch64. (#4561)","summary":"grub2: Fix the build on aarch64. (#4561)"},
+  {"date":"2026-12-28","category":"Moonbase","repository":"core","module":"","version":"","commit":"66edee7733a196c2abac5891a2d7d25b9a73ae31","title":"unzip: Fix the build on aarch64. (#4562)","summary":"unzip: Fix the build on aarch64. (#4562)"},
+  {"date":"2026-12-28","category":"Moonbase","repository":"core","module":"","version":"","commit":"bbe4dea579665b76ef85a71a3e6c033cfc845899","title":"linux: Fix the build on aarch64. (#4560)","summary":"linux: Fix the build on aarch64. (#4560)"},
+  {"date":"2026-12-28","category":"Moonbase","repository":"other","module":"","version":"","commit":"5db783668344e5461f2edc602db656558c88a6bc","title":"gradle: update from 9.9.3 to 9.9.4","summary":"gradle: update from 9.9.3 to 9.9.4"},
+  {"date":"2026-12-28","category":"Moonbase","repository":"xorg","module":"","version":"","commit":"d457d73ee10e61b176b66db9e832ff07b8cbf4ba","title":"xterm: update from 414 to 415","summary":"xterm: update from 414 to 415"}
+]
