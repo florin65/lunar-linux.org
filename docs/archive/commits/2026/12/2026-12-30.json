@@ -1,0 +1,9 @@
+[
+  {"date":"2026-12-30","category":"Moonbase","repository":"core","module":"","version":"","commit":"da1c52fa766b1345c6460c2889276ddf98b71fd5","title":"glibc: Update the 2.44 stable branch patch, fixes 20 CVEs (#4565)","summary":"glibc: Update the 2.44 stable branch patch, fixes 20 CVEs (#4565)"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"rtorrent","version":"0.16.33","commit":"09810686342e12dcc3525ec942c8f3b8a402aaa0","title":"rtorrent updated to 0.16.33","summary":"version bumped to 0.16.33"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"libpaper","version":"2.3.1","commit":"0a63fe6c61cedb93bf239a563c36b093f7ab6eac","title":"libpaper updated to 2.3.1","summary":"version bumped to 2.3.1"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"libtorrent","version":"0.16.33","commit":"289ae7b100030e19483f38ed6d49af23999f47c6","title":"libtorrent updated to 0.16.33","summary":"version bumped to 0.16.33"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"","version":"","commit":"5cd8e1c0d7f2926ff84ab7982f48e80b9492f834","title":"rtorrent 0.16.33: bump libtorrent to 0.16.33 to satisfy configure requirement","summary":"rtorrent 0.16.33: bump libtorrent to 0.16.33 to satisfy configure requirement"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"enchant","version":"2.8.23","commit":"90220c9b187afcb9d37754bccb98f70bf14597a7","title":"enchant updated to 2.8.23","summary":"version bumped to 2.8.23"},
+  {"date":"2026-12-30","category":"Moonbase","repository":"other","module":"imagesize","version":"2.0.2","commit":"e02169ce37a2010857e855ad08fe4352658c5e4b","title":"imagesize updated to 2.0.2","summary":"version bumped to 2.0.2"}
+]
