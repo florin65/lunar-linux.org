@@ -1,5 +1,7 @@
 [
-  {"date":"2026-12-31","category":"Moonbase","repository":"core","module":"","version":"","commit":"03654842032642a8417ea0d4addc018630bd9851","title":"lunar: Add MIN_VERSION, moonbase needs lunar 64 or newer.","summary":"lunar: Add MIN_VERSION, moonbase needs lunar 64 or newer."},
-  {"date":"2026-12-31","category":"Moonbase","repository":"other","module":"inotify-tools","version":"4.26.346","commit":"1ba307c41974700d751b541bd2e6fef54a820896","title":"inotify-tools updated to 4.26.346","summary":"version bumped to 4.26.346"},
-  {"date":"2026-12-31","category":"Moonbase","repository":"other","module":"tmux","version":"3.8b","commit":"aa1480ccc6cbbeb362e22e080f44aab9080410d0","title":"tmux updated to 3.8b","summary":"version bumped to 3.8b"}
+  {"date":"2027-01-01","category":"Moonbase","repository":"other","module":"","version":"","commit":"146e72f963219213c27692996fbf997b62439852","title":"libdvdread: update from 7.1.1 to 7.1.2","summary":"libdvdread: update from 7.1.1 to 7.1.2"},
+  {"date":"2027-01-01","category":"Moonbase","repository":"other","module":"","version":"","commit":"38f1c0d9f08074eca2e82c4ce172d3b3680e489b","title":"a52dec: update from 0.8.0 to 0.8.1","summary":"a52dec: update from 0.8.0 to 0.8.1"},
+  {"date":"2027-01-01","category":"Moonbase","repository":"other","module":"","version":"","commit":"3efe6b894aec9ee9ef442d182f4d67302de31350","title":"maven: update from 3.10.0 to 3.10.3","summary":"maven: update from 3.10.0 to 3.10.3"},
+  {"date":"2027-01-01","category":"Moonbase","repository":"other","module":"","version":"","commit":"5493a2c2d3c35a129d4dfe11211637040e15fc74","title":"cargo-c: update from 0.10.28 to 0.10.29","summary":"cargo-c: update from 0.10.28 to 0.10.29"},
+  {"date":"2027-01-01","category":"Moonbase","repository":"other","module":"inotify-tools","version":"4.26.354","commit":"e2b767fd4853f9d1095755b6501460bd8d55abaa","title":"inotify-tools updated to 4.26.354","summary":"version bumped to 4.26.354"}
 ]
